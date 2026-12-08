@@ -1,6 +1,6 @@
 ---
-updated: 2026-09-11T00:00:00Z
-entries: 396
+updated: 2026-12-08T00:00:00Z
+entries: 397
 ---
 # Note Catalog
 
@@ -426,7 +426,7 @@ entries: 396
 - **Automation Tool Selection** | knowledge-note | 2025-11-17 | [knowledge, info, nocode, automation, comparison] | Decision framework for Zapier vs Make vs n8n based on team skills, scale, budget, security | → Zapier, Make, n8n
 
 ## PROJECTS
-- **Projects** | basic-note | 2022-08-22 | [projects] | Hub listing all active and historical personal and client projects, from Qamera AI to PLSoft engagements. | → Qamera AI, PLSoft, Agentic Systems, Value Builders, Value Builders Tribe, Brain, Tech News Weekly, Travelcast AI, AGRE, Tech To The Rescue, Jakub Głąb Agent System, ShareFund, PROJECTS/ARCHIVE/AH/AutomationHouse, PROJECTS/ARCHIVE/Drug Temperature Control System, PROJECTS/ARCHIVE/Genti Retail
+- **Projects** | basic-note | 2022-08-22 | [projects] | Hub listing all active and historical personal and client projects, from Qamera AI to PLSoft engagements. | → Qamera AI, PLSoft, Agentic Systems, Value Builders, Value Builders Tribe, Brain, Tech News Weekly, Travelcast AI, Capital Guard, AGRE, Tech To The Rescue, Jakub Głąb Agent System, ShareFund, PROJECTS/ARCHIVE/AH/AutomationHouse, PROJECTS/ARCHIVE/Drug Temperature Control System, PROJECTS/ARCHIVE/Genti Retail
 
 ## PROJECTS/AGENTIC-SYSTEMS
 - **Agentic AI Repos** | knowledge-note | 2026-05-10 | [project, ai, agents, architecture, claude-code, skills] | Hub: 3 repos (agentic-ai-system, agentic-ai-private, shared-skills+private-skills) forming 200IQ LABS + PLSoft agent infrastructure | → Agentic Systems, agentic-ai-system, agentic-ai-private, Agentic Skills Submodules, Qamera AI, PLSoft, Agent Skills, Awesome Claude Code, Superpowers, Karpathy Skills
@@ -438,6 +438,9 @@ entries: 396
 
 ## PROJECTS/AGRE
 - **AGRE** | basic-note | 2026-06-13 | [project, plsoft, client, real-estate, nextjs, i18n] | PLSoft client engagement — multilingual Costa Blanca real-estate platform: Next.js + Drizzle + Supabase, Kyero XML feed imports, manual admin curation | → PLSoft, Next.js, Tailwind CSS, Supabase, Drizzle ORM, NextAuth, Resend, Cloudflare, Vercel, Git, 1Password, Replicate, pnpm, Spec-driven SEO and GEO, Dev Libraries & Build Tools, Ops, Collaboration, Analytics & Community SaaS
+
+## PROJECTS/CAPITAL-GUARD
+- **Capital Guard** | basic-note | 2026-12-08 | [project, fintech, risk-management, python, trading, personal-finance] | Product spec: capital-protection system — cash-flow diagnostic, risk rules, Python trade-audit bot | → My Investment Strategy, Investing Psychology, Cognitive Biases in Investing, The Psychology of Money, Asset Allocation and Diversification
 
 ## PROJECTS/ARCHIVE
 - **AI Trends 2026 Notes** | basic-note | 2026-01-02 | [basic] | Notes on 8 AI trends for 2026: multi-agent orchestration, digital labor, physical AI, quantum, edge reasoning | → -
