@@ -19,6 +19,7 @@ summary: "Hub listing all active and historical personal and client projects, fr
 6. [[Brain]] — Digital garden (brain.lipowczan.pl)
 7. [[Tech News Weekly]] — Automated weekly tech newsletter (PLSoft)
 8. [[Travelcast AI]] — AI travel-podcast generator + website
+9. [[Capital Guard]] — Trading audit & capital protection system
 
 ### PLSoft client engagements
 - [[AGRE]] — Multilingual Costa Blanca real-estate platform
