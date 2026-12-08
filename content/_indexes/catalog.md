@@ -440,7 +440,7 @@ entries: 397
 - **AGRE** | basic-note | 2026-06-13 | [project, plsoft, client, real-estate, nextjs, i18n] | PLSoft client engagement — multilingual Costa Blanca real-estate platform: Next.js + Drizzle + Supabase, Kyero XML feed imports, manual admin curation | → PLSoft, Next.js, Tailwind CSS, Supabase, Drizzle ORM, NextAuth, Resend, Cloudflare, Vercel, Git, 1Password, Replicate, pnpm, Spec-driven SEO and GEO, Dev Libraries & Build Tools, Ops, Collaboration, Analytics & Community SaaS
 
 ## PROJECTS/CAPITAL-GUARD
-- **Capital Guard** | basic-note | 2026-12-08 | [project, fintech, risk-management, python, trading, personal-finance] | Product spec: capital-protection system — cash-flow diagnostic, risk rules, Python trade-audit bot | → My Investment Strategy, Investing Psychology, Cognitive Biases in Investing, The Psychology of Money, Asset Allocation and Diversification
+- **Capital Guard** | basic-note | 2026-12-08 | [project, fintech, risk-management, python, trading, personal-finance] | Capital-protection system: risk rules, trade auditor, copytrade calibration, macro context — implemented, paper mode | → My Investment Strategy, Investing Psychology, Cognitive Biases in Investing, The Psychology of Money, Asset Allocation and Diversification
 
 ## PROJECTS/ARCHIVE
 - **AI Trends 2026 Notes** | basic-note | 2026-01-02 | [basic] | Notes on 8 AI trends for 2026: multi-agent orchestration, digital labor, physical AI, quantum, edge reasoning | → -

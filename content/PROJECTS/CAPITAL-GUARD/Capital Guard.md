@@ -90,5 +90,12 @@ An automated auditor that runs on a schedule and reports:
 - [[Asset Allocation and Diversification]]
 
 ## 📖 Status
-- #todo/complete Review the existing Python bot repo and map its features to this spec
-- #todo/complete Fill in the first monthly cash-flow questionnaire to calibrate the limits
+- 2026-12-08 — first implementation lives in a private Python repo (paper-trading crypto bot + this audit layer):
+  - Trade auditor: metrics, rule breaches (size, stop, daily loss, trading past the daily limit), error patterns (revenge, overtrading, size creep after losses, holding losers)
+  - Calibrator: derives the risk-rule values from own trades or a copy-trading leader's history and fills only empty config fields
+  - Risk gate: no buy without loaded limits, stop and target
+  - Macro context: correlation, lead/lag and divergence vs. other markets, reaction to economic events, historical analogs — explains, never votes
+  - Read-only exchange connector (ccxt), pytest suite and CI
+- House rule kept: the bot never invents a number; every threshold is a user-owned config value
+- #todo/complete Load the risk limits from a copy-trading history and run 2–3 months of paper validation
+- #todo/complete Fill in the first monthly cash-flow questionnaire to calibrate the risk-capital ceiling
